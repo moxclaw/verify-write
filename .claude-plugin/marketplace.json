@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "verify-write",
+  "version": "1.0.0",
+  "description": "A 200 is not proof: fetch each write back and compare it, field by field, with what was sent.",
+  "owner": {
+    "name": "moxclaw"
+  },
+  "plugins": [
+    {
+      "name": "verify-write",
+      "description": "A 200 is not proof: fetch each write back and compare it, field by field, with what was sent.",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

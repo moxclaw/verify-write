@@ -1,0 +1,16 @@
+{
+  "name": "verify-write",
+  "description": "A 200 is not proof: fetch each write back and compare it, field by field, with what was sent.",
+  "version": "1.0.0",
+  "author": {
+    "name": "moxclaw"
+  },
+  "homepage": "https://github.com/moxclaw/verify-write",
+  "repository": "https://github.com/moxclaw/verify-write",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "api",
+    "agents"
+  ]
+}
